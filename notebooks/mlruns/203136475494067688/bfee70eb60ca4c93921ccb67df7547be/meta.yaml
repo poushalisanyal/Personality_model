@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Acer/Desktop/personality_ml_project/mlruns/203136475494067688/bfee70eb60ca4c93921ccb67df7547be/artifacts
+end_time: 1771252394247
+entry_point_name: ''
+experiment_id: '203136475494067688'
+lifecycle_stage: active
+run_id: bfee70eb60ca4c93921ccb67df7547be
+run_name: DecisionTree
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1771252386485
+status: 3
+tags: []
+user_id: Acer

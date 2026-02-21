@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Acer/Desktop/personality_ml_project/mlruns/203136475494067688/models/m-0c265675729f45a780a9f2477210adb1/artifacts
+creation_timestamp: 1771250002612
+experiment_id: '203136475494067688'
+last_updated_timestamp: 1771250010003
+model_id: m-0c265675729f45a780a9f2477210adb1
+model_type: null
+name: RandomForest
+source_run_id: 83afce0f9e2040d0a45e88bedeb56b33
+status: 2
+status_message: null

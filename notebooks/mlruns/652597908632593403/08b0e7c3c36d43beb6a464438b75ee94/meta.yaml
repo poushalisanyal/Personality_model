@@ -1,0 +1,14 @@
+artifact_uri: file:c:/Users/Acer/Desktop/personality_ml_project/notebooks/mlruns/652597908632593403/08b0e7c3c36d43beb6a464438b75ee94/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '652597908632593403'
+lifecycle_stage: active
+run_id: 08b0e7c3c36d43beb6a464438b75ee94
+run_name: AdaBoostClassifier
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1771183247941
+status: 1
+tags: []
+user_id: Acer

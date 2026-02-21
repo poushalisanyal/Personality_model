@@ -1,0 +1,14 @@
+artifact_uri: file:c:/Users/Acer/Desktop/personality_ml_project/notebooks/mlruns/652597908632593403/a8919a3c683d4e23b0df84ac3626300a/artifacts
+end_time: 1771183223564
+entry_point_name: ''
+experiment_id: '652597908632593403'
+lifecycle_stage: active
+run_id: a8919a3c683d4e23b0df84ac3626300a
+run_name: LogisticRegression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1771183215620
+status: 3
+tags: []
+user_id: Acer

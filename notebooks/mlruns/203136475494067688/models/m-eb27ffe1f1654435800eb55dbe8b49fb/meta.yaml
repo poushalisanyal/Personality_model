@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Acer/Desktop/personality_ml_project/mlruns/203136475494067688/models/m-eb27ffe1f1654435800eb55dbe8b49fb/artifacts
+creation_timestamp: 1771250010707
+experiment_id: '203136475494067688'
+last_updated_timestamp: 1771250016840
+model_id: m-eb27ffe1f1654435800eb55dbe8b49fb
+model_type: null
+name: SVM
+source_run_id: 8a0540ecba984edfba102c073c294539
+status: 2
+status_message: null

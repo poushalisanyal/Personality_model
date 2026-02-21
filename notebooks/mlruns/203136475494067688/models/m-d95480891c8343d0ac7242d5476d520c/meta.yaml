@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Acer/Desktop/personality_ml_project/mlruns/203136475494067688/models/m-d95480891c8343d0ac7242d5476d520c/artifacts
+creation_timestamp: 1771250017051
+experiment_id: '203136475494067688'
+last_updated_timestamp: 1771250023578
+model_id: m-d95480891c8343d0ac7242d5476d520c
+model_type: null
+name: DecisionTree
+source_run_id: 60b2284c0a7741309ac2abecd8b9c577
+status: 2
+status_message: null

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Acer/Desktop/personality_ml_project/mlruns/203136475494067688/b9f72a3e7793475792892c7d18fe5a15/artifacts
+end_time: 1771252386476
+entry_point_name: ''
+experiment_id: '203136475494067688'
+lifecycle_stage: active
+run_id: b9f72a3e7793475792892c7d18fe5a15
+run_name: SVM
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1771252379860
+status: 3
+tags: []
+user_id: Acer

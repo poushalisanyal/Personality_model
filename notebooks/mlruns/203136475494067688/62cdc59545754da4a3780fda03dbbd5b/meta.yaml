@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Acer/Desktop/personality_ml_project/mlruns/203136475494067688/62cdc59545754da4a3780fda03dbbd5b/artifacts
+end_time: 1771250051905
+entry_point_name: ''
+experiment_id: '203136475494067688'
+lifecycle_stage: active
+run_id: 62cdc59545754da4a3780fda03dbbd5b
+run_name: MLP
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1771250038787
+status: 3
+tags: []
+user_id: Acer

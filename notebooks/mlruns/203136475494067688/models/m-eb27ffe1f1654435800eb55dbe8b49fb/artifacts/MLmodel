@@ -1,0 +1,23 @@
+artifact_path: file:///C:/Users/Acer/Desktop/personality_ml_project/mlruns/203136475494067688/models/m-eb27ffe1f1654435800eb55dbe8b49fb/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.12
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.9.0
+model_id: m-eb27ffe1f1654435800eb55dbe8b49fb
+model_size_bytes: 29690
+model_uuid: m-eb27ffe1f1654435800eb55dbe8b49fb
+prompts: null
+run_id: 8a0540ecba984edfba102c073c294539
+utc_time_created: '2026-02-16 13:53:30.811438'

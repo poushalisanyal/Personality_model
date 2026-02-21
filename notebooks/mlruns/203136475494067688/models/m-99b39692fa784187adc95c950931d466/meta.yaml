@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Acer/Desktop/personality_ml_project/mlruns/203136475494067688/models/m-99b39692fa784187adc95c950931d466/artifacts
+creation_timestamp: 1771252402581
+experiment_id: '203136475494067688'
+last_updated_timestamp: 1771252408579
+model_id: m-99b39692fa784187adc95c950931d466
+model_type: null
+name: Xgboost
+source_run_id: 40aa2869328049a5897ece65ee37279d
+status: 2
+status_message: null

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Acer/Desktop/personality_ml_project/mlruns/203136475494067688/399a465791be443e9fffe1bfadf9b67d/artifacts
+end_time: 1771250038781
+entry_point_name: ''
+experiment_id: '203136475494067688'
+lifecycle_stage: active
+run_id: 399a465791be443e9fffe1bfadf9b67d
+run_name: Xgboost
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1771250031638
+status: 3
+tags: []
+user_id: Acer

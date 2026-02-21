@@ -1,0 +1,10 @@
+artifact_location: file:c:/Users/Acer/Desktop/personality_ml_project/notebooks/mlruns/652597908632593403/models/m-b422f4b15477474b85ac004b5fafa4fa/artifacts
+creation_timestamp: 1771207537302
+experiment_id: '652597908632593403'
+last_updated_timestamp: 1771207543289
+model_id: m-b422f4b15477474b85ac004b5fafa4fa
+model_type: null
+name: MLP
+source_run_id: b2ff6205cf3d48b4908a66a776493c85
+status: 2
+status_message: null

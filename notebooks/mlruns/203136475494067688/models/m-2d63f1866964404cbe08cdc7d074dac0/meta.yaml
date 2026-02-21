@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Acer/Desktop/personality_ml_project/mlruns/203136475494067688/models/m-2d63f1866964404cbe08cdc7d074dac0/artifacts
+creation_timestamp: 1771249984289
+experiment_id: '203136475494067688'
+last_updated_timestamp: 1771250000245
+model_id: m-2d63f1866964404cbe08cdc7d074dac0
+model_type: null
+name: LogisticRegression
+source_run_id: 967144087e29485b849eca1408f00a7b
+status: 2
+status_message: null

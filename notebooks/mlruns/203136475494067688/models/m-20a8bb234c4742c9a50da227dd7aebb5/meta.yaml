@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Acer/Desktop/personality_ml_project/mlruns/203136475494067688/models/m-20a8bb234c4742c9a50da227dd7aebb5/artifacts
+creation_timestamp: 1771250024773
+experiment_id: '203136475494067688'
+last_updated_timestamp: 1771250031606
+model_id: m-20a8bb234c4742c9a50da227dd7aebb5
+model_type: null
+name: AdaBoostClassifier
+source_run_id: f5464ef7b40344808394caa7d5f8ebf3
+status: 2
+status_message: null
